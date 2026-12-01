@@ -1,5 +1,5 @@
 # 🛒 WB / Ozon — Sales & Profitability Analytics (Power BI)
-##### [Переключить на русский](README_RU.md) | [Switch to English](README.md)
+##### [← Back to portfolio](../README.md) | [Переключить на русский](README_RU.md)
 
 ![WB / Ozon Analytics](Images/WB_Ozon_Analytics.png)
 
@@ -264,4 +264,4 @@ Profit in the demonstration dataset is calculated taking into account commission
 | **AdventureWorks Sales** | **HR Employee Attrition** | **Netflix Analysis** |
 | Retail sales and distribution | Employee attrition analysis | Netflix content analysis |
 
-[← Back to portfolio](README_RU.md)
+[← Back to portfolio](../README.md)
