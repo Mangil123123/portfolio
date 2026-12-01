@@ -244,7 +244,7 @@ The dataset includes product data, monthly sales and buyouts, expenses, profit, 
 
 **Data files:** `products.csv`, `sales_monthly.csv`, `returns_reasons.csv`.
 
-**Report file:** [📥 Download .pbix](Files/WB_Ozon_Analytics.pbix) — final Power BI report, Power BI Desktop (free) is required to view.
+**Report file:** [📥 Download .pbix](https://raw.githubusercontent.com/Mangil123123/portfolio/main/WB_Ozon_Analytics/Files/WB_Ozon_Analytics.pbix) — final Power BI report, Power BI Desktop (free) is required to view.
 
 Profit in the demonstration dataset is calculated taking into account commissions, logistics, storage, advertising, cost of goods and return costs. The cost of returned goods is not deducted from revenue separately; return costs include reverse logistics and 2% of the price. This is a demonstration financial model, not an accounting calculation of the seller's actual profit.
 
