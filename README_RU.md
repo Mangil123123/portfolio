@@ -3,6 +3,11 @@
 Специализируюсь на визуализации данных: беру сырые данные (Excel, CSV, выгрузки из баз данных), очищаю и трансформирую в Power Query, строю интерактивные дашборды в Power BI (DAX, Power Query)
 ## Проекты
 
+### 🛒 WB / Ozon — Аналитика продаж и прибыльности
+[![WB / Ozon Analytics](WB_Ozon_Analytics/Images/WB_Ozon_Analytics.png)](WB_Ozon_Analytics/README_RU.md)
+Дашборд в Power BI для анализа продаж и прибыльности товаров на маркетплейсах Wildberries и Ozon: выручка, прибыль, маржа, рекламные расходы и возвраты.
+[Посмотреть проект →](WB_Ozon_Analytics/README_RU.md)
+
 ### 📊 RavenStack — SaaS Retention & Revenue
 [![RavenStack SaaS Retention & Revenue](RavenStack/Images/RavenStack.png)](RavenStack/README_RU.md)
 Дашборд в Power BI для анализа выручки и удержания B2B SaaS: динамика MRR, причины оттока, качество поддержки и детализация по аккаунтам.
