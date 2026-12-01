@@ -1,6 +1,6 @@
-# 🛒 WB / Ozon — Sales & Profitability Analytics (Power BI)
+# 🛒 WB / Ozon — Sales & Profitability Analytics (Power BI) 
 ##### [← Back to portfolio](../README.md) | [Переключить на русский](README_RU.md)
-
+### English version of the dashboard coming soon
 ![WB / Ozon Analytics](Images/WB_Ozon_Analytics.png)
 
 ## About the project
