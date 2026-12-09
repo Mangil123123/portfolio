@@ -4,8 +4,7 @@ I specialize in data visualization: I take raw data (Excel, CSV, database export
 ## Projects
 
 ### 🛒 WB / Ozon — Sales & Profitability Analytics
-### English version of the dashboard coming soon
-[![WB / Ozon Analytics](WB_Ozon_Analytics/Images/WB_Ozon_Analytics.png)](WB_Ozon_Analytics/README.md)
+[![WB / Ozon Analytics](WB_Ozon_Analytics/Images/WB_Ozon_Analytics_en.png)](WB_Ozon_Analytics/README.md)
 Power BI dashboard for analyzing sales and product profitability on Wildberries and Ozon marketplaces: revenue, profit, margin, ad spend and returns.
 [View Project →](WB_Ozon_Analytics/README.md)
 
