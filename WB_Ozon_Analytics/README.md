@@ -1,7 +1,6 @@
 # 🛒 WB / Ozon — Sales & Profitability Analytics (Power BI) 
 ##### [← Back to portfolio](../README.md) | [Переключить на русский](README_RU.md)
-### English version of the dashboard coming soon
-![WB / Ozon Analytics](Images/WB_Ozon_Analytics.png)
+![WB / Ozon Analytics](Images/WB_Ozon_Analytics_en.png)
 
 ## About the project
 
@@ -199,7 +198,7 @@ Measures use the current filter context, so indicators are recalculated when sel
 - Indicators and labels formatted in rubles and percents.
 - Visualizations grouped by task: dynamics, categories, returns, products.
 
-![WB / Ozon Analytics — interactivity demo](Images/WB_Ozon_Analytics.gif)
+![WB / Ozon Analytics — interactivity demo](Images/WB_Ozon_Analytics_en.gif)
 
 ## Skills applied
 
