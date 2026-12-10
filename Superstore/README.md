@@ -105,21 +105,20 @@ Educational project based on the public Superstore dataset, adapted for real-wor
 
 | | | |
 |---|---|---|
-| <a href="../RavenStack/README.md"><img src="../RavenStack/Images/RavenStack.png" width="300" alt="RavenStack"></a> | <a href="../Amazon_Ecommerce/README.md"><img src="../Amazon_Ecommerce/Images/Amazon_Ecommerce.png" width="300" alt="Amazon"></a> | <a href="../Olist_Ecommerce/README.md"><img src="../Olist_Ecommerce/Images/Olist_Ecommerce.png" width="300" alt="Olist"></a> |
-| **RavenStack — SaaS Retention & Revenue** | **Amazon E-Commerce** | **Olist E-Commerce** |
-| B2B SaaS revenue & retention | US marketplace analytics | Brazilian e-commerce |
+| <a href="../WB_Ozon_Analytics/README.md"><img src="../WB_Ozon_Analytics/Images/WB_Ozon_Analytics_en.png" width="300" alt="WB / Ozon"></a> | <a href="../RavenStack/README.md"><img src="../RavenStack/Images/RavenStack.png" width="300" alt="RavenStack"></a> | <a href="../Amazon_Ecommerce/README.md"><img src="../Amazon_Ecommerce/Images/Amazon_Ecommerce.png" width="300" alt="Amazon"></a> |
+| **WB / Ozon** | **RavenStack — SaaS Retention & Revenue** | **Amazon E-Commerce** |
+| Marketplace sales analytics | B2B SaaS revenue & retention | US marketplace analytics |
 
 | | | |
 |---|---|---|
-| <a href="../Telco_Churn/README.md"><img src="../Telco_Churn/Images/Churn_Dashboard.png" width="300" alt="Telco Churn"></a> | <a href="../Airbnb_NYC/README.md"><img src="../Airbnb_NYC/images/Airbnb_NYC.png" width="300" alt="Airbnb"></a> | <a href="../HR_Employee_Attrition/README.md"><img src="../HR_Employee_Attrition/images/HR_dashboard.png" width="300" alt="HR"></a> |
-| **Telco Churn** | **Airbnb NYC** | **HR Analytics** |
-| Telecom churn analysis | Short-term rental market | Employee attrition |
+| <a href="../Olist_Ecommerce/README.md"><img src="../Olist_Ecommerce/Images/Olist_Ecommerce.png" width="300" alt="Olist"></a> | <a href="../Telco_Churn/README.md"><img src="../Telco_Churn/Images/Churn_Dashboard.png" width="300" alt="Telco Churn"></a> | <a href="../Airbnb_NYC/README.md"><img src="../Airbnb_NYC/images/Airbnb_NYC.png" width="300" alt="Airbnb"></a> |
+| **Olist E-Commerce** | **Telco Churn** | **Airbnb NYC** |
+| Brazilian e-commerce | Telecom churn analysis | Short-term rental market |
 
-| | |
-|---|---|
-| <a href="../AdventureWorks_Sales_Dashboard/README.md"><img src="../AdventureWorks_Sales_Dashboard/images/AdventureWorks_Sales_Dashboard.png" width="300" alt="AdventureWorks"></a> | <a href="../Netflix_analysis/README.md"><img src="../Netflix_analysis/images/Netflix_dashboard3.png" width="300" alt="Netflix"></a> |
-| **AdventureWorks Sales** | **Netflix Analysis** |
-| Retail sales & distribution | Netflix content analysis |
+| | | |
+|---|---|---|
+| <a href="../HR_Employee_Attrition/README.md"><img src="../HR_Employee_Attrition/images/HR_dashboard.png" width="300" alt="HR"></a> | <a href="../AdventureWorks_Sales_Dashboard/README.md"><img src="../AdventureWorks_Sales_Dashboard/images/AdventureWorks_Sales_Dashboard.png" width="300" alt="AdventureWorks"></a> | <a href="../Netflix_analysis/README.md"><img src="../Netflix_analysis/images/Netflix_dashboard3.png" width="300" alt="Netflix"></a> |
+| **HR Analytics** | **AdventureWorks Sales** | **Netflix Analysis** |
+| Employee attrition | Retail sales & distribution | Netflix content analysis |
 
 [← Back to portfolio](../README.md)
-
