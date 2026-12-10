@@ -64,30 +64,30 @@ The `DimDate` and `DimCategory` directories filter the facts by date and categor
 
 ### 3. DAX measures
 
-All indicators are calculated with separate DAX measures in the `_Measures` table — 19 measures in total, grouped by purpose: base metrics, cost structure, funnel, SKU analytics, dynamics and return reasons.
+All indicators are calculated with separate DAX measures in the `_Measures` table — 19 base measures in total, grouped by purpose: base metrics, cost structure, funnel, SKU analytics, dynamics and return reasons. For the English version of the report, 7 more measures with English names are added that simply reference the base ones, so only the labels change.
 
-**Revenue (buyouts)**
+**Выручка (выкупы)**
 
 ```dax
 Выручка (выкупы) =
 SUM ( 'SalesMonthly'[revenue_rub] )
 ```
 
-**Profit**
+**Прибыль**
 
 ```dax
 Прибыль =
 SUM ( 'SalesMonthly'[profit_rub] )
 ```
 
-**Margin %**
+**Маржа %**
 
 ```dax
 Маржа % =
 DIVIDE ( [Прибыль], [Выручка (выкупы)] )
 ```
 
-**Advertising %**
+**Реклама %**
 
 ```dax
 Реклама % =
@@ -97,7 +97,7 @@ DIVIDE (
 )
 ```
 
-**Return costs %**
+**Возвраты (затраты) %**
 
 ```dax
 Возвраты (затраты) % =
@@ -107,10 +107,10 @@ DIVIDE (
 )
 ```
 
-**Возвраты %**
+**Доля возвратов %**
 
 ```dax
-Возвраты % =
+Доля возвратов % =
 DIVIDE (
     SUM ( 'SalesMonthly'[returns_units] ),
     SUM ( 'SalesMonthly'[buyouts_units] )
@@ -119,7 +119,7 @@ DIVIDE (
 
 In the product matrix the measure is displayed under the business label "Return share %".
 
-**Number of unprofitable SKUs**
+**Убыточные SKU**
 
 ```dax
 Убыточные SKU =
@@ -135,6 +135,25 @@ COUNTROWS (
 
 ```dax
 Возвраты по причинам = SUM ( 'ReturnsReasons'[returns_units] )
+```
+
+**English measures (English version of the report)**
+
+```dax
+// English labels: each references the base measure, calculation is unchanged
+Revenue (buyouts) = [Выручка (выкупы)]
+
+Profit = [Прибыль]
+
+Margin % = [Маржа %]
+
+Advertising % = [Реклама %]
+
+Return costs % = [Возвраты (затраты) %]
+
+Unprofitable SKUs = [Убыточные SKU]
+
+Number of returns by reason = [Возвраты по причинам]
 ```
 
 **Other model measures**
